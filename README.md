@@ -141,6 +141,7 @@ py -3.12 -m venv .venv
 # Windows:
 .\.venv\Scripts\activate
 python -m pip install -r requirements-lock.txt
+```
 
 ### 2) Обучение и артефакты
 python -m src.train_a
@@ -155,7 +156,7 @@ python -m evaluation.evaluate_on_test
 - `compare_a_vs_b.json` — bootstrap CI + permutation p-values
 - `test_metrics.json` — one-shot финальная оценка на test
 
-*Tech stack*
+**Tech stack**
 - Python, NumPy, Pandas
 - scikit-learn (Pipeline, ColumnTransformer, LogisticRegression)
 - optbinning (WOE / binning)
