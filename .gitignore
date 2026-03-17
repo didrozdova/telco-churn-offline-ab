@@ -1,0 +1,31 @@
+# ---- Python / venv ----
+.venv/
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# ---- OS / IDE ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Data ----
+data/raw/
+data/processed/
+*.csv
+
+# ---- Artifacts / models ----
+artifacts/**
+!artifacts/ab_offline/compare_a_vs_b.json
+!artifacts/final/test_metrics.json
+!artifacts/model_a/metrics.json
+!artifacts/model_b/metrics.json
+
+# Optional: if you keep reports as generated images
+reports/**/*.png
+reports/**/*.pdf
